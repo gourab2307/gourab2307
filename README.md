@@ -66,12 +66,12 @@ Practice C++ with **200 DSA problems** and **982 test cases**, run code in real 
 
 | Category | Technologies |
 | --- | --- |
-| Languages | ![C, C++ and JavaScript](https://skillicons.dev/icons?i=c,cpp,js&theme=dark) <br> C · C++ · JavaScript · SQL |
-| Frontend | ![HTML, CSS, React and Tailwind CSS](https://skillicons.dev/icons?i=html,css,react,tailwind&theme=dark) <br> HTML · CSS · React.js · Tailwind CSS |
-| Backend | ![Node.js and Express.js](https://skillicons.dev/icons?i=nodejs,express&theme=dark) <br> Node.js · Express.js · REST APIs · JWT · bcrypt · Judge0 API |
-| Cloud | ![Vercel](https://skillicons.dev/icons?i=vercel&theme=dark) <br> Vercel · Render · MongoDB Atlas · TiDB Cloud |
-| AI & Databases | ![MySQL and MongoDB](https://skillicons.dev/icons?i=mysql,mongodb&theme=dark) <br> Gemini API · RAG · Vector Search · MySQL · MongoDB · TiDB |
-| Developer tools | ![Git, GitHub, Postman and Vite](https://skillicons.dev/icons?i=git,github,postman,vite&theme=dark) <br> Git · GitHub · Postman · Vite |
+| Languages | <img width="40" height="40" src="https://skillicons.dev/icons?i=c&amp;theme=dark" alt="C" title="C" /> &nbsp; <img width="40" height="40" src="https://skillicons.dev/icons?i=cpp&amp;theme=dark" alt="C++" title="C++" /> &nbsp; <img width="40" height="40" src="https://skillicons.dev/icons?i=js&amp;theme=dark" alt="JavaScript" title="JavaScript" /> &nbsp; <img width="40" height="40" src="https://api.iconify.design/lucide/database.svg?color=%237dd3fc" alt="SQL" title="SQL" /> <br> C · C++ · JavaScript · SQL |
+| Frontend | <img width="40" height="40" src="https://skillicons.dev/icons?i=html&amp;theme=dark" alt="HTML" title="HTML" /> &nbsp; <img width="40" height="40" src="https://skillicons.dev/icons?i=css&amp;theme=dark" alt="CSS" title="CSS" /> &nbsp; <img width="40" height="40" src="https://skillicons.dev/icons?i=react&amp;theme=dark" alt="React.js" title="React.js" /> &nbsp; <img width="40" height="40" src="https://skillicons.dev/icons?i=tailwind&amp;theme=dark" alt="Tailwind CSS" title="Tailwind CSS" /> <br> HTML · CSS · React.js · Tailwind CSS |
+| Backend | <img width="40" height="40" src="https://skillicons.dev/icons?i=nodejs&amp;theme=dark" alt="Node.js" title="Node.js" /> &nbsp; <img width="40" height="40" src="https://skillicons.dev/icons?i=express&amp;theme=dark" alt="Express.js" title="Express.js" /> &nbsp; <img width="40" height="40" src="https://api.iconify.design/mdi/api.svg?color=%237dd3fc" alt="REST APIs" title="REST APIs" /> &nbsp; <img width="40" height="40" src="https://api.iconify.design/logos/jwt-icon.svg?color=%237dd3fc" alt="JWT" title="JWT" /> &nbsp; <img width="40" height="40" src="https://api.iconify.design/lucide/lock-keyhole.svg?color=%237dd3fc" alt="bcrypt" title="bcrypt" /> &nbsp; <img width="40" height="40" src="https://api.iconify.design/lucide/terminal.svg?color=%237dd3fc" alt="Judge0 API" title="Judge0 API" /> <br> Node.js · Express.js · REST APIs · JWT · bcrypt · Judge0 API |
+| Cloud | <img width="40" height="40" src="https://skillicons.dev/icons?i=vercel&amp;theme=dark" alt="Vercel" title="Vercel" /> &nbsp; <img width="40" height="40" src="https://api.iconify.design/simple-icons/render.svg?color=%237dd3fc" alt="Render" title="Render" /> &nbsp; <img width="40" height="40" src="https://skillicons.dev/icons?i=mongodb&amp;theme=dark" alt="MongoDB Atlas" title="MongoDB Atlas" /> &nbsp; <img width="40" height="40" src="https://api.iconify.design/lucide/cloud.svg?color=%237dd3fc" alt="TiDB Cloud" title="TiDB Cloud" /> <br> Vercel · Render · MongoDB Atlas · TiDB Cloud |
+| AI & Databases | <img width="40" height="40" src="https://api.iconify.design/simple-icons/googlegemini.svg?color=%237dd3fc" alt="Gemini API" title="Gemini API" /> &nbsp; <img width="40" height="40" src="https://api.iconify.design/lucide/book-open.svg?color=%237dd3fc" alt="RAG" title="RAG" /> &nbsp; <img width="40" height="40" src="https://api.iconify.design/lucide/waypoints.svg?color=%237dd3fc" alt="Vector Search" title="Vector Search" /> &nbsp; <img width="40" height="40" src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" alt="MySQL" title="MySQL" /> &nbsp; <img width="40" height="40" src="https://skillicons.dev/icons?i=mongodb&amp;theme=dark" alt="MongoDB" title="MongoDB" /> &nbsp; <img width="40" height="40" src="https://api.iconify.design/lucide/boxes.svg?color=%237dd3fc" alt="TiDB" title="TiDB" /> <br> Gemini API · RAG · Vector Search · MySQL · MongoDB · TiDB |
+| Developer tools | <img width="40" height="40" src="https://skillicons.dev/icons?i=git&amp;theme=dark" alt="Git" title="Git" /> &nbsp; <img width="40" height="40" src="https://skillicons.dev/icons?i=github&amp;theme=dark" alt="GitHub" title="GitHub" /> &nbsp; <img width="40" height="40" src="https://skillicons.dev/icons?i=postman&amp;theme=dark" alt="Postman" title="Postman" /> &nbsp; <img width="40" height="40" src="https://skillicons.dev/icons?i=vite&amp;theme=dark" alt="Vite" title="Vite" /> <br> Git · GitHub · Postman · Vite |
 
 ## GitHub Stats
 
@@ -88,7 +88,7 @@ Practice C++ with **200 DSA problems** and **982 test cases**, run code in real 
 
 ### GitHub Trophies
 
-[![Gourab Taran’s GitHub trophies](https://github-profile-trophy.vercel.app/?username=gourab2307&theme=nord&no-frame=true&no-bg=true&column=6&row=1&margin-w=8)](https://github.com/gourab2307)
+[![Gourab Taran’s GitHub trophies](https://github-profile-trophy-fork-two.vercel.app/?username=gourab2307&theme=nord&no-frame=true&no-bg=true&column=6&row=1&margin-w=8)](https://github.com/gourab2307)
 
 ### Contribution Activity
 
