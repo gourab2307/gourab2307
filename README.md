@@ -35,7 +35,7 @@ const gourab = {
 
 MediFlow helps patients book appointments and get AI-powered assistance, with separate dashboards for each user role.
 
-[![MediFlow repository](https://github-readme-stats.vercel.app/api/pin/?username=gourab2307&repo=mediflow&theme=nord&title_color=7dd3fc&icon_color=7dd3fc&text_color=7dd3fc&border_color=7dd3fc)](https://github.com/gourab2307/mediflow)
+[![MediFlow repository](https://github-stats-extended.vercel.app/api/pin/?username=gourab2307&repo=mediflow&theme=nord&title_color=7dd3fc&icon_color=7dd3fc&text_color=7dd3fc&border_color=7dd3fc)](https://github.com/gourab2307/mediflow)
 
 | Layer | Technology |
 | --- | --- |
@@ -51,7 +51,7 @@ MediFlow helps patients book appointments and get AI-powered assistance, with se
 
 Practice C++ with **200 DSA problems** and **982 test cases**, run code in real time, and track your progress.
 
-[![SolveEmber repository](https://github-readme-stats.vercel.app/api/pin/?username=gourab2307&repo=SolveEmber-Public&theme=nord&title_color=7dd3fc&icon_color=7dd3fc&text_color=7dd3fc&border_color=7dd3fc)](https://github.com/gourab2307/SolveEmber-Public)
+[![SolveEmber repository](https://github-stats-extended.vercel.app/api/pin/?username=gourab2307&repo=SolveEmber-Public&theme=nord&title_color=7dd3fc&icon_color=7dd3fc&text_color=7dd3fc&border_color=7dd3fc)](https://github.com/gourab2307/SolveEmber-Public)
 
 | Layer | Technology |
 | --- | --- |
@@ -76,8 +76,8 @@ Practice C++ with **200 DSA problems** and **982 test cases**, run code in real 
 ## GitHub Stats
 
 <p align="center">
-  <img width="54%" src="https://github-readme-stats.vercel.app/api?username=gourab2307&amp;show_icons=true&amp;theme=nord&amp;title_color=7dd3fc&amp;text_color=7dd3fc&amp;icon_color=7dd3fc&amp;border_color=7dd3fc&amp;ring_color=7dd3fc" alt="Gourab Taran’s GitHub stats" />
-  <img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gourab2307&amp;layout=compact&amp;theme=nord&amp;title_color=7dd3fc&amp;text_color=7dd3fc&amp;border_color=7dd3fc" alt="Most used languages in gourab2307’s repositories" />
+  <img width="54%" src="https://github-stats-extended.vercel.app/api?username=gourab2307&amp;show_icons=true&amp;theme=nord&amp;title_color=7dd3fc&amp;text_color=7dd3fc&amp;icon_color=7dd3fc&amp;border_color=7dd3fc&amp;ring_color=7dd3fc" alt="Gourab Taran’s GitHub stats" />
+  <img width="41%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=gourab2307&amp;layout=compact&amp;theme=nord&amp;title_color=7dd3fc&amp;text_color=7dd3fc&amp;border_color=7dd3fc" alt="Most used languages in gourab2307’s repositories" />
 </p>
 
 ### Contribution Streak
