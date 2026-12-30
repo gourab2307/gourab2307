@@ -88,7 +88,7 @@ Practice C++ with **200 DSA problems** and **982 test cases**, run code in real 
 
 ### GitHub Trophies
 
-[![Gourab Taran’s GitHub trophies](https://github-profile-trophy-fork-two.vercel.app/?username=gourab2307&theme=nord&no-frame=true&no-bg=true&column=6&row=1&margin-w=8)](https://github.com/gourab2307)
+[![Gourab Taran’s GitHub trophies](https://trophy.ryglcloud.net/?username=gourab2307&theme=nord&no-frame=true&no-bg=true&column=6&row=1&margin-w=8)](https://github.com/gourab2307)
 
 ### Contribution Activity
 
